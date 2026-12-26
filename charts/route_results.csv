@@ -1,0 +1,11 @@
+Trip,Airline,Direct price,BFS route,BFS price,A* route,A* price
+Delhi -> Chennai,AirAsia,no direct,Delhi -> Bangalore -> Chennai,9178,Delhi -> Bangalore -> Chennai,9178
+Mumbai -> Kolkata,AirAsia,no direct,Mumbai -> Bangalore -> Kolkata,11824,Mumbai -> Delhi -> Kolkata,10588
+Delhi -> Hyderabad,Vistara,4907,Delhi -> Hyderabad,4907,Delhi -> Hyderabad,4907
+Bangalore -> Kolkata,Vistara,no direct,Bangalore -> Delhi -> Kolkata,11998,Bangalore -> Delhi -> Kolkata,11998
+Chennai -> Mumbai,GO_FIRST,6648,Chennai -> Mumbai,6648,Chennai -> Mumbai,6648
+Hyderabad -> Delhi,GO_FIRST,5244,Hyderabad -> Delhi,5244,Hyderabad -> Delhi,5244
+Kolkata -> Chennai,SpiceJet,6265,Kolkata -> Chennai,6265,Kolkata -> Chennai,6265
+Delhi -> Bangalore,SpiceJet,5339,Delhi -> Bangalore,5339,Delhi -> Bangalore,5339
+Mumbai -> Delhi,Indigo,4936,Mumbai -> Delhi,4936,Mumbai -> Delhi,4936
+Delhi -> Chennai,Air_India,11254,Delhi -> Chennai,11254,Delhi -> Hyderabad -> Chennai,9368

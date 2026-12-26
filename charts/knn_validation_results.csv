@@ -1,0 +1,9 @@
+Model,MAE,RMSE,R2
+"KNN k=5, no scaling",5416,8713,0.855
+"KNN k=5, with scaling",2533,4751,0.957
+KNN k=3,2420,4677,0.958
+KNN k=7,2670,4935,0.953
+KNN k=2 euclidean uniform,2376,4820,0.955
+KNN k=2 euclidean distance,2336,4847,0.955
+KNN k=2 manhattan uniform,2305,4695,0.958
+KNN k=2 manhattan distance,2251,4706,0.958

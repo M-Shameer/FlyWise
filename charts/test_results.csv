@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2,Train time (s),Predict time (s)
+Baseline (average price),19962,22862,-0.0,0.05,0.0
+KNN (best),2281,4661,0.958,0.03,3.79
+Random Forest (best),1683,3395,0.978,4.86,0.1
